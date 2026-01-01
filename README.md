@@ -1,2 +1,17 @@
 # MoodLens
-MoodLens is an AI-powered mood visualization tool that turns your writing, emails, or social media posts into dynamic emotion heatmaps. Using NLP sentiment analysis and color-coded visuals, it identifies joy, anger, sadness, or surprise in your text. Users can track emotional trends over days, weeks, or months, creating a personal emotional diary.
+AI tool for visualizing emotions in text through interactive heatmaps.
+
+## Features
+- Real-time sentiment analysis
+- Word-level emotion tracking
+- Exportable emotion heatmaps
+- Trend analysis over time
+
+## Installation
+git clone https://github.com/username/moodlens.git
+cd moodlens
+pip install -r requirements.txt
+
+## Usage
+python moodlens.py "Your text goes here"
+
